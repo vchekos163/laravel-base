@@ -13,7 +13,7 @@ return [
     |
     */
 
-    'name' => env('APP_NAME', 'Individual Schedule'),
+    'name' => env('APP_NAME', 'Laravel Base'),
 
     /*
     |--------------------------------------------------------------------------
